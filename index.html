@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BUDDY — A Companion That Cares | Coming Soon (www.iambuddy.in)</title>
+  <meta name="description" content="BUDDY is an upcoming compact, round, clip-on wearable personal safety device. Your safety shouldn't depend on your phone. Coming soon at www.iambuddy.in.">
+  <meta property="og:title" content="BUDDY — A Companion That Cares">
+  <meta property="og:description" content="Your safety shouldn't depend on your phone. Meet BUDDY, an upcoming phone-independent personal safety wearable currently under development.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.iambuddy.in">
+  <link rel="canonical" href="https://www.iambuddy.in/">
+  <meta name="theme-color" content="#050408">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Ambient Background -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand-logo" aria-label="BUDDY Home">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="navLogoGrad" x1="8" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#E9D5FF"/>
+              <stop offset="55%" stop-color="#A855F7"/>
+              <stop offset="100%" stop-color="#6D28D9"/>
+            </linearGradient>
+          </defs>
+          <path d="M16 12C16 9.79086 17.7909 8 20 8C22.2091 8 24 9.79086 24 12V24.5C26.2 22.8 28.9 21.8 31.8 21.8C39.2 21.8 45 27.6 45 35C45 42.4 39.2 48.2 31.8 48.2C24.4 48.2 16 42.6 16 35V12Z" fill="url(#navLogoGrad)"/>
+          <circle cx="31.5" cy="35" r="9.5" fill="#050408"/>
+          <circle cx="31.5" cy="35" r="4.2" fill="#C4B5FD"/>
+          <path d="M40.5 13C46.5 14.3 51.2 19 52.5 25" stroke="#A855F7" stroke-width="2.7" stroke-linecap="round"/>
+          <path d="M42.5 7.5C51 9.3 57.6 16 59.5 24.5" stroke="#8B5CF6" stroke-width="2.7" stroke-linecap="round"/>
+          <path d="M38.5 18.5C42 19.2 44.8 22 45.5 25.5" stroke="#C4B5FD" stroke-width="2.7" stroke-linecap="round"/>
+        </svg>
+        <span>BUDDY</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#product">Product</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#why-buddy">Why BUDDY</a></li>
+          <li><a href="#mission">Mission</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#coming-soon" class="btn btn-primary btn-sm">Coming Soon</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
+    <a href="#about">About Us</a>
+    <a href="#product">Our Product</a>
+    <a href="#features">Key Features</a>
+    <a href="#how-it-works">How It Works</a>
+    <a href="#why-buddy">Why BUDDY</a>
+    <a href="#mission">Our Mission</a>
+    <a href="#coming-soon">Coming Soon</a>
+  </div>
+
+  <main>
+    <!-- 1. HOME / HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Coming Soon &bull; Upcoming Innovation</span>
+          </div>
+
+          <p class="hero-tagline">BUDDY &mdash; A Companion That Cares.</p>
+          <h1 class="hero-title">
+            Your safety shouldn&rsquo;t depend on <span class="text-gradient">your phone.</span>
+          </h1>
+          <p class="hero-description">
+            Meet <strong>BUDDY</strong>, an upcoming compact, round, clip-on wearable personal safety device engineered to alert your trusted circle and transmit live GPS in seconds&mdash;silently and independently.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#product" class="btn btn-primary">
+              Explore the Wearable
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#how-it-works" class="btn btn-secondary">How It Works</a>
+          </div>
+
+          <div class="hero-trust-strip">
+            <div class="trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+              <span>Phone-Independent</span>
+            </div>
+            <div class="trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+              <span>Discreet Clip-On Design</span>
+            </div>
+            <div class="trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Live GPS &amp; Silent SOS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="floating-badge top-left">
+            <span class="dot" aria-hidden="true"></span>
+            <span>Triple Press &amp; Voice Code</span>
+          </div>
+
+          <div class="hero-device-frame">
+            <img
+              src="assets/buddy-device-hero.jpg"
+              alt="BUDDY compact round matte-black clip-on personal safety wearable front and side clip profile"
+              width="968"
+              height="700"
+              fetchpriority="high"
+            >
+          </div>
+
+          <div class="floating-badge bottom-right">
+            <span class="dot" aria-hidden="true"></span>
+            <span>In Active Development</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT US SECTION -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="reveal">
+          <span class="eyebrow">About Us</span>
+          <h2 class="section-title">Why we created <span class="text-gradient">BUDDY.</span></h2>
+          <p class="section-lead" style="margin-bottom: 18px;">
+            In moments of sudden danger, reaching into a bag, unlocking a phone screen, and navigating an app takes precious seconds you may not have&mdash;or worse, draws unwanted attention.
+          </p>
+          <p class="section-lead">
+            BUDDY was born from a simple realization: personal safety technology should feel effortless, discreet, and always within reach. Currently under active development for launch at <a href="#home" class="inline-link"><strong>www.iambuddy.in</strong></a>, BUDDY is designed as a calm, dependable wearable companion that works when your phone cannot.
+          </p>
+
+          <div class="about-pillars">
+            <div class="mini-stat">
+              <strong>Safe</strong>
+              <span>Instant silent SOS</span>
+            </div>
+            <div class="mini-stat">
+              <strong>Secure</strong>
+              <span>Live GPS telemetry</span>
+            </div>
+            <div class="mini-stat">
+              <strong>Together</strong>
+              <span>Community-first care</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-card reveal">
+          <p class="about-quote">
+            &ldquo;Because safety shouldn&rsquo;t have to wait for an unlocked screen, a charged phone, or a free hand.&rdquo;
+          </p>
+          <ul class="problem-list">
+            <li>
+              <span class="icon-box" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+              <span><strong>Built for real-world emergencies:</strong> Late commutes, solo travel, and public spaces where pulling out a phone is difficult or risky.</span>
+            </li>
+            <li>
+              <span class="icon-box" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+              <span><strong>Zero screen distraction:</strong> No notifications, no feeds&mdash;one dedicated safety purpose engineered for reliability.</span>
+            </li>
+            <li>
+              <span class="icon-box" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+              <span><strong>Upcoming hardware innovation:</strong> Thoughtfully crafted from prototype to pilot testing with real users in mind.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. OUR PRODUCT SECTION -->
+    <section class="section section-tight" id="product">
+      <div class="container">
+        <div class="product-showcase reveal">
+          <div class="product-image-wrap">
+            <img
+              src="assets/buddy-product-full.jpg"
+              alt="BUDDY compact round matte-black clip-on personal safety wearable product visual"
+              width="1024"
+              height="576"
+              loading="lazy"
+            >
+          </div>
+
+          <div>
+            <div class="dev-pill">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>Upcoming Hardware &bull; Currently Under Development</span>
+            </div>
+            <span class="eyebrow">Our Product</span>
+            <h2 class="section-title">Compact. Round. Clip-on confidence.</h2>
+            <p class="section-lead">
+              BUDDY is a featherlight, pebble-round personal safety wearable finished in subtle matte black. Engineered with an integrated rear spring clip and a recessed tactile center button, it attaches seamlessly to your collar, sleeve, pocket, or bag strap.
+            </p>
+
+            <div class="spec-grid">
+              <div class="spec-item">
+                <h4>Effortless Clip-On Fit</h4>
+                <p>Durable spring clip holds securely on jackets, kurtas, collars, or backpack straps.</p>
+              </div>
+              <div class="spec-item">
+                <h4>Tactile Recessed Button</h4>
+                <p>Easy to find by touch in total darkness while preventing accidental bumps.</p>
+              </div>
+              <div class="spec-item">
+                <h4>USB-C Rechargeable</h4>
+                <p>Modern universal charging built for long-lasting readiness every day.</p>
+              </div>
+              <div class="spec-item">
+                <h4>Discreet Silhouette</h4>
+                <p>Blends effortlessly into daily attire without looking like an alarm device.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. KEY FEATURES SECTION (ALL 7 FEATURES) -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Key Features</span>
+          <h2 class="section-title">Seven layers of <span class="text-gradient">quiet protection.</span></h2>
+          <p class="section-lead">
+            Every detail inside BUDDY is being engineered so help can be summoned naturally, discreetly, and independently in critical moments.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <!-- 1. GPS Location Tracking -->
+          <article class="feature-card featured-wide reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <h3>GPS Location Tracking</h3>
+            <p>
+              Continuously captures and shares accurate real-time GPS coordinates during an active alert so trusted contacts and emergency responders know exactly where you are&mdash;even while moving.
+            </p>
+          </article>
+
+          <!-- 2. Silent SOS Alert -->
+          <article class="feature-card featured-wide reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                <line x1="2" y1="2" x2="22" y2="22"></line>
+              </svg>
+            </div>
+            <h3>Silent SOS Alert</h3>
+            <p>
+              Dispatches urgent distress notifications silently without blaring sirens or bright screen flashes, helping you call for help without escalating a tense situation.
+            </p>
+          </article>
+
+          <!-- 3. Button Activation -->
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"></circle>
+                <circle cx="12" cy="12" r="4"></circle>
+              </svg>
+            </div>
+            <h3>Button Activation</h3>
+            <p>
+              A dedicated, centrally recessed physical button lets you trigger protection by feel alone&mdash;no eyes required.
+            </p>
+          </article>
+
+          <!-- 4. Triple Press Activation -->
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v4"></path>
+                <path d="M12 18v4"></path>
+                <path d="M4.93 4.93l2.83 2.83"></path>
+                <path d="M16.24 16.24l2.83 2.83"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </div>
+            <h3>Triple Press Activation</h3>
+            <p>
+              An intentional three-press sequence activates an emergency SOS rapidly while filtering out everyday accidental bumps.
+            </p>
+          </article>
+
+          <!-- 5. Voice-Code Activation -->
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                <line x1="12" y1="19" x2="12" y2="23"></line>
+                <line x1="8" y1="23" x2="16" y2="23"></line>
+              </svg>
+            </div>
+            <h3>Voice-Code Activation</h3>
+            <p>
+              Hands-free activation using your personal discreet voice code when pressing the button isn&rsquo;t possible.
+            </p>
+          </article>
+
+          <!-- 6. Phone-Independent Activation -->
+          <article class="feature-card featured-wide reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+                <line x1="12" y1="20" x2="12.01" y2="20"></line>
+              </svg>
+            </div>
+            <h3>Phone-Independent Activation</h3>
+            <p>
+              Designed with built-in standalone connectivity so BUDDY works even if your smartphone is out of battery, left behind, locked, or out of reach.
+            </p>
+          </article>
+
+          <!-- 7. Vibration Feedback -->
+          <article class="feature-card featured-wide reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="7" y="4" width="10" height="16" rx="3"></rect>
+                <path d="M3 8v8"></path>
+                <path d="M21 8v8"></path>
+              </svg>
+            </div>
+            <h3>Vibration Feedback</h3>
+            <p>
+              A gentle, unmistakable haptic pulse confirms your SOS alert has been received and transmitted&mdash;giving you silent reassurance without anyone around noticing.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. HOW IT WORKS SECTION -->
+    <section class="section section-tight" id="how-it-works">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">How It Works</span>
+          <h2 class="section-title">Protection in three <span class="text-gradient">effortless steps.</span></h2>
+          <p class="section-lead">
+            Designed so there is nothing to open, type, or unlock when every second counts.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card reveal">
+            <div class="step-num">01</div>
+            <h3>Clip &amp; Carry Naturally</h3>
+            <p>
+              Snap BUDDY onto your collar, jacket lapel, sleeve, or bag strap. Its compact round profile weighs next to nothing and stays ready all day.
+            </p>
+          </div>
+
+          <div class="step-card reveal">
+            <div class="step-num">02</div>
+            <h3>Activate Without Your Phone</h3>
+            <p>
+              Triple-press the tactile center button or speak your custom voice code. BUDDY activates independently&mdash;no phone pairing or screen unlocking required.
+            </p>
+          </div>
+
+          <div class="step-card reveal">
+            <div class="step-num">03</div>
+            <h3>Silent Haptic Confirmation &amp; SOS</h3>
+            <p>
+              Feel a subtle vibration feedback confirming your alert is live as BUDDY dispatches a silent SOS with real-time GPS tracking to your trusted contacts.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. WHY BUDDY SECTION -->
+    <section class="section" id="why-buddy">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Why BUDDY</span>
+          <h2 class="section-title">Purpose-built safety vs. <span class="text-gradient">everyday gadgets.</span></h2>
+          <p class="section-lead">
+            Phones and smartwatches were built for notifications and apps&mdash;not discreet, zero-friction emergencies. Here is how BUDDY stands apart.
+          </p>
+        </div>
+
+        <div class="comparison-grid">
+          <!-- Phone Safety Apps -->
+          <div class="compare-card reveal">
+            <span class="compare-badge">Traditional Approach</span>
+            <h3>Phone Safety Apps</h3>
+            <ul class="compare-list">
+              <li>
+                <svg class="icon-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="18" y1="6" x2="6" y2="18"></line>
+                  <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+                <span>Requires retrieving, unlocking, and tapping a screen under stress.</span>
+              </li>
+              <li>
+                <svg class="icon-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="18" y1="6" x2="6" y2="18"></line>
+                  <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+                <span>Stops working if your phone battery dies, loses signal, or is taken.</span>
+              </li>
+              <li>
+                <svg class="icon-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="18" y1="6" x2="6" y2="18"></line>
+                  <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+                <span>Bright screen light and phone handling draw unwanted attention.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Smartwatches -->
+          <div class="compare-card reveal">
+            <span class="compare-badge">General Wearables</span>
+            <h3>Smartwatches</h3>
+            <ul class="compare-list">
+              <li>
+                <svg class="icon-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="18" y1="6" x2="6" y2="18"></line>
+                  <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+                <span>Often rely on Bluetooth tethering to a nearby smartphone.</span>
+              </li>
+              <li>
+                <svg class="icon-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="18" y1="6" x2="6" y2="18"></line>
+                  <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+                <span>Expensive, bulky on the wrist, and packed with distracting alerts.</span>
+              </li>
+              <li>
+                <svg class="icon-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="18" y1="6" x2="6" y2="18"></line>
+                  <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+                <span>Requires daily charging and two-handed screen interaction.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- BUDDY -->
+          <div class="compare-card buddy-highlight reveal">
+            <span class="compare-badge">The BUDDY Difference</span>
+            <h3>BUDDY Wearable</h3>
+            <ul class="compare-list">
+              <li>
+                <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span><strong>100% Phone-Independent:</strong> Works on its own even without a phone nearby.</span>
+              </li>
+              <li>
+                <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span><strong>Discreet Clip-On Form:</strong> Compact, round, and subtle on any outfit or bag.</span>
+              </li>
+              <li>
+                <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span><strong>Dual Trigger + Haptics:</strong> Triple-press or voice code with silent vibration feedback.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. OUR MISSION SECTION -->
+    <section class="section section-tight" id="mission">
+      <div class="container">
+        <div class="mission-banner reveal">
+          <span class="eyebrow">Our Mission</span>
+          <h2 class="section-title">Empowering women to move <span class="text-gradient">fearlessly.</span></h2>
+          <p class="section-lead" style="max-width: 720px; margin: 0 auto;">
+            BUDDY exists to advance women&rsquo;s empowerment and everyday safety awareness. Whether commuting late after work, attending college, traveling solo, or walking home, everyone deserves the freedom to step outside with confidence&mdash;knowing a caring companion is always with them.
+          </p>
+
+          <div class="mission-pillars">
+            <div class="mission-pill">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+              <span>Safety</span>
+            </div>
+            <div class="mission-pill">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+              <span>Support</span>
+            </div>
+            <div class="mission-pill">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+              <span>Confidence</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. COMING SOON / PRODUCT LAUNCH ANNOUNCEMENT -->
+    <section class="section" id="coming-soon">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Coming Soon</span>
+          <h2 class="section-title">Building the future of <span class="text-gradient">personal safety.</span></h2>
+          <p class="section-lead">
+            BUDDY is an upcoming innovation currently under active development and engineering validation. We are perfecting every detail before our official launch.
+          </p>
+        </div>
+
+        <div class="roadmap-grid">
+          <div class="roadmap-card reveal">
+            <div class="roadmap-status">Phase 01 &bull; Foundation</div>
+            <h3>Industrial &amp; Ergonomic Design</h3>
+            <p>
+              Shaping a pocket-sized, round, clip-on wearable with recessed button ergonomics and discreet everyday styling.
+            </p>
+          </div>
+
+          <div class="roadmap-card active reveal">
+            <div class="roadmap-status">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>Phase 02 &bull; In Progress</span>
+            </div>
+            <h3>Hardware &amp; Safety Engineering</h3>
+            <p>
+              Developing phone-independent SOS telemetry, triple-press and voice-code recognition, GPS accuracy, and haptic feedback reliability.
+            </p>
+          </div>
+
+          <div class="roadmap-card reveal">
+            <div class="roadmap-status">Phase 03 &bull; Upcoming</div>
+            <h3>Official Public Launch</h3>
+            <p>
+              Completing final safety and reliability checks ahead of our official public launch on <a href="#home" class="inline-link">www.iambuddy.in</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="#home" class="brand-logo" aria-label="BUDDY Back to Top">
+            <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="footLogoGrad" x1="8" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#E9D5FF"/>
+                  <stop offset="55%" stop-color="#A855F7"/>
+                  <stop offset="100%" stop-color="#6D28D9"/>
+                </linearGradient>
+              </defs>
+              <path d="M16 12C16 9.79086 17.7909 8 20 8C22.2091 8 24 9.79086 24 12V24.5C26.2 22.8 28.9 21.8 31.8 21.8C39.2 21.8 45 27.6 45 35C45 42.4 39.2 48.2 31.8 48.2C24.4 48.2 16 42.6 16 35V12Z" fill="url(#footLogoGrad)"/>
+              <circle cx="31.5" cy="35" r="9.5" fill="#050408"/>
+              <circle cx="31.5" cy="35" r="4.2" fill="#C4B5FD"/>
+              <path d="M38.5 18.5C42 19.2 44.8 22 45.5 25.5" stroke="#C4B5FD" stroke-width="2.7" stroke-linecap="round"/>
+              <path d="M40.5 13C46.5 14.3 51.2 19 52.5 25" stroke="#A855F7" stroke-width="2.7" stroke-linecap="round"/>
+              <path d="M42.5 7.5C51 9.3 57.6 16 59.5 24.5" stroke="#8B5CF6" stroke-width="2.7" stroke-linecap="round"/>
+            </svg>
+            <span>BUDDY</span>
+          </a>
+          <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 8px;">
+            A Companion That Cares &bull; <a href="#home" class="inline-link">www.iambuddy.in</a>
+          </p>
+        </div>
+
+        <div class="social-row" aria-label="Social Media Links">
+          <a href="https://www.instagram.com/iambuddy.in/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="BUDDY on Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="BUDDY on LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="BUDDY on X">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4l16 16"></path>
+              <path d="M20 4L4 20"></path>
+            </svg>
+          </a>
+          <a href="mailto:contact@iambuddy.in" class="social-btn" aria-label="Email BUDDY">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 BUDDY (<a href="#home" class="inline-link">www.iambuddy.in</a>). Product currently under development.</span>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#features">Features</a>
+          <a href="#mission">Mission</a>
+          <a href="privacy.html" data-open-privacy>Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Privacy Policy Modal -->
+  <div class="modal-backdrop" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyModalTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h2 id="privacyModalTitle">BUDDY Privacy Policy</h2>
+        <button class="modal-close" id="closePrivacyModal" aria-label="Close Privacy Policy">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p>
+          <strong>Effective Date:</strong> December 2026 &bull; <strong>Website:</strong> <a href="#home" class="inline-link">www.iambuddy.in</a>
+        </p>
+        <h3>1. Pre-Launch Information</h3>
+        <p>
+          BUDDY is currently under development. This Coming Soon website is an informational preview and does not collect personal registration data through on-site forms.
+        </p>
+        <h3>2. Inquiries &amp; Communication</h3>
+        <p>
+          If you reach out to us via email or our official social channels, we use your contact details solely to respond to your inquiry. We never sell, rent, or share your information for third-party marketing.
+        </p>
+        <h3>3. Safety &amp; Location Privacy Principles</h3>
+        <p>
+          When BUDDY launches, live GPS tracking and SOS alerts are designed to activate strictly upon deliberate user trigger (button, triple press, or private voice code) and share data exclusively with your authorized emergency contacts and responders.
+        </p>
+        <h3>4. Questions &amp; Standalone Policy</h3>
+        <p>
+          For any privacy question, email <a href="mailto:contact@iambuddy.in" class="inline-link">contact@iambuddy.in</a>. You may also view the standalone <a href="privacy.html" class="inline-link">Privacy Policy page</a>.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
